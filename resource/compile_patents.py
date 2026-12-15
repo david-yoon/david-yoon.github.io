@@ -53,7 +53,7 @@ for index, row in df.iterrows():
         item += "\t\t<br><i>{}</i>\n".format(row["authors"].replace("Seunghyun Yoon", "<u>Seunghyun Yoon</u>").replace("S Yoon", "<u>S Yoon</u>"))
         
         # add number and date
-        item += "\t\t<br>{}, {}\n".format(row["number"].strip(), row["date"].strip())
+        item += "\t\t<br>{}, {}\n".format(row["number"].strip(), row["date"].strip().removesuffix(" 00:00:00"))
     
         item += "\t\t<p>\n"
         item += "\t</li>\n"
